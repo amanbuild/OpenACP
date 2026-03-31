@@ -30,7 +30,7 @@ body:
       options:
         - README.md
         - GitBook docs (openacp.gitbook.io)
-        - CONTRIBUTING.md
+        - Contributing guide (GitBook)
         - CLI help text
         - Code comments / JSDoc
         - Other

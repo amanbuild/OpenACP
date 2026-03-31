@@ -55,3 +55,5 @@
 - [ ] I have added/updated tests (if applicable)
 - [ ] My changes don't introduce new warnings or errors
 - [ ] I have run `pnpm build` successfully
+- [ ] My changes are backward compatible with existing config and data formats
+- [ ] If changing plugin API / PluginContext: I have updated `src/cli/plugin-template/`

@@ -20,7 +20,6 @@ body:
         - New platform adapter
         - CLI
         - REST API
-        - Web UI / Dashboard
         - Session management
         - Agent support
         - Voice features

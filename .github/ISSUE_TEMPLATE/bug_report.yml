@@ -13,7 +13,7 @@ body:
     attributes:
       label: OpenACP Version
       description: Run `openacp --version` to get this
-      placeholder: "e.g. 0.6.10"
+      placeholder: "e.g. 2026.331.1"
     validations:
       required: true
 
@@ -21,32 +21,23 @@ body:
     id: platform
     attributes:
       label: Messaging Platform
-      description: Which platform were you using when the bug occurred?
+      description: "Which platform were you using? Note: Discord/Slack adapter issues may belong in their own repos."
       options:
         - Telegram
         - Discord
         - Slack
         - REST API
         - CLI
-        - Web UI
         - Other
     validations:
       required: true
 
-  - type: dropdown
+  - type: input
     id: agent
     attributes:
       label: AI Agent
-      description: Which agent were you using?
-      options:
-        - Claude Code
-        - Codex
-        - Gemini CLI
-        - Cursor
-        - goose
-        - Cline
-        - Other (specify in description)
-        - N/A
+      description: "Which agent were you using? Run `openacp agents list` for exact name."
+      placeholder: "e.g. Claude Code, Codex, Gemini CLI, N/A"
     validations:
       required: true
 
@@ -92,7 +83,7 @@ body:
     attributes:
       label: Configuration
       description: Relevant parts of your `~/.openacp/config.json` (remove secrets!)
-      render: typescript
+      render: json
 
   - type: input
     id: os
